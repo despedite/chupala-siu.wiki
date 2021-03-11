@@ -65,4 +65,16 @@ Esto es opcional - pero recomendado. Podés hacer que se envíe un correo a tu c
 
 Para esto, se va a necesitar la dirección de correo a la cual enviar los correos (la tuya), el nombre de usuario y la contraseña de la dirección de correo la cual envía (tiene que ser Gmail). Debido a la sensibilidad de la data que lleva esto, recomiendo altamente crear una dirección de correo exclusivamente para Chupala SIU.
 
-Puede que tengas que activar [aplicaciones poco seguras](https://www.google.com/settings/security/lesssecureapps) en la configuración de Google para la cuenta de correo.
+Puede que tengas que activar [aplicaciones poco seguras](https://www.google.com/settings/security/lesssecureapps) en la configuración de Google para la cuenta de correo que envía.
+
+- **URL**
+
+![](https://raw.githubusercontent.com/despedite/chupala-siu/main/wiki/Captura%20de%20pantalla%20de%202021-03-11%2020-29-47.png)
+
+La URL del login de tu SIU Guaraní, y la pantalla principal cuando te logueás. ChupalaSIU solo fué testeado en la versión de SIU Guaraní que usa la Universidad Nacional de Quilmes, así que puede que no funcione igual de bien en otras.
+
+- **Cooldown**
+
+![](https://raw.githubusercontent.com/despedite/chupala-siu/main/wiki/Captura%20de%20pantalla%20de%202021-03-11%2020-29-53.png)
+
+El tiempo que tarda el código de pasar de ṕagina a página. Si tu conexión a internet es mala y te tira errores de timeout, talvez convenga subir este valor.
