@@ -1,5 +1,7 @@
 *Así que decidiste probar ChupalaSIU.* ¡Bienvenid@! Tené en cuenta que el setup puede tardar de 5 a 15 minutos, dependiendo de tu nivel de experiencia - así que recomendaría que hagas el setup o *antes* de que empiecen las inscripciones, o *después*, cuando no encuentres cupos y te encuentres en ese limbo familiar de no saber cuando van a llenarlos.
 
+Esta guía de instalación es comprensiva - no le tengas miedo al tamaño, la mayoría de los pasos tardan poco y nada.
+
 (También que no me responsabilizo por las consecuencias del uso de esta herramienta - pero eso es lingo técnico.)
 
 ## Instalar Python
@@ -28,8 +30,29 @@ El script depende de ciertas variables para funcionar correctamente, desde la pa
 
 - **Path al Webdriver**
 
+![](https://raw.githubusercontent.com/despedite/chupala-siu/main/wiki/Captura%20de%20pantalla%20de%202021-03-11%2020-28-59.png)
+
 Un webdriver, resumido, es una aplicación que nos permite abrir un navegador y simular acciones en el vía código. Es, esencialmente, lo que hace que CSIU pueda leer la página web y notificarte de algún cambio en vez de que vos lo tengas que hacer manualmente. [(Más info para nerds)](https://www.selenium.dev/documentation/en/webdriver/)
 
 Descargá el Webdriver apropiado para el navegador que usas - ya sea [Chrome](https://sites.google.com/a/chromium.org/chromedriver/home) o [Firefox](https://github.com/mozilla/geckodriver/releases/tag/v0.29.0) - y dejalos en una carpeta. Preferiblemente, la misma donde está el resto del código. Lo probé solo con Chrome, así que tus resultados pueden diferir. 
 
 En fin - lo que necesitamos acá es el PATH (donde esta guardado ese webdriver en el disco duro). Si estás en Windows, usás Google Chrome y lo guardaste en Descargas, el path se vería algo parecido a `C:\Users\Usuario\Descargas\chromedriver`.
+
+- **Cursos y Comisiones**
+
+![](https://raw.githubusercontent.com/despedite/chupala-siu/main/wiki/Captura%20de%20pantalla%20de%202021-03-11%2020-29-05.png)
+
+Esta es la parte más manual: el programa necesita saber los cursos a los que estás interesad@ en unirte, y que horarios (comisiones) te sirven.
+
+Para esto, dirigite a SIU Guaraní manualmente y encontrá el código de la materia a la que te quieras inscribir (debería estar al lado del título). Podés introducir más de una comisión en un curso, en orden de prioridad (un horario te sirve más que otro), poniendolós en una lista.
+
+Digamos que quiero inscribirme a dos comisiones: Matemática I ("00498") y Introducción a Desarrollo de Videojuegos ("01173"). En Matemática me sirven los horarios de la comisión 4 ("498-4-G13"), y si esa no está disponible, la comisión 2 ("498-2-G13"). En Desarrollo de Videojuegos solo me sirve la comisión 3 ("1173-3-G13"). La estructura se vería así:
+
+```python
+subjects = {
+	"00487": ["487-4-G14", "487-5-G14", "487-3-G14", "487-2-G14", "487-1-G14"],
+	"01033": ["1033-2-G14", "1033-4-G14", "1033-3-G14", "1033-1-G14"]
+}
+```
+
+Si no se entiende la sintáxis, [acá hay una guía.](https://devcode.la/tutoriales/diccionarios-en-python/).
