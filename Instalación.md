@@ -81,6 +81,6 @@ El tiempo que tarda el código de pasar de ṕagina a página. Si tu conexión a
 
 ## Correr el código
 
-¡Si ya está todo listo - instaladas las dependencias, modificadas las variables - estamos listos para correr el programa! En la misma carpeta donde está siu.py, en la terminal, ejecutá `python siu.py [DNI]`, donde DNI es tu número de documento.
+Si ya está todo listo - instaladas las dependencias, modificadas las variables - ¡estamos listos para correr el programa! En la misma carpeta donde está siu.py, en la terminal, ejecutá `python siu.py [DNI]`, donde DNI es tu número de documento.
 
 Al correr este código, te va a solicitar la contraseña que uses para loguearte en SIU Guaraní - y si introdujiste las credenciales correctas, el código va a empezar a correr por su cuenta, y revisar todo automáticamente. Minimizá la ventana del navegador, y dejá que el programa haga lo suyo.
