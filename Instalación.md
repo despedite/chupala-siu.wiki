@@ -71,7 +71,7 @@ Puede que tengas que activar [aplicaciones poco seguras](https://www.google.com/
 
 ![](https://raw.githubusercontent.com/despedite/chupala-siu/main/wiki/Captura%20de%20pantalla%20de%202021-03-11%2020-29-47.png)
 
-La URL del login de tu SIU Guaraní, y la pantalla principal cuando te logueás. ChupalaSIU solo fué testeado en la versión de SIU Guaraní que usa la Universidad Nacional de Quilmes, así que puede que no funcione igual de bien en otras.
+La URL del login de tu SIU Guaraní, y la del sitio que muestra todas las inscripciones disponibles. ChupalaSIU solo fué testeado en la versión de SIU Guaraní que usa la Universidad Nacional de Quilmes, así que puede que no funcione igual de bien en otras.
 
 - **Cooldown**
 
